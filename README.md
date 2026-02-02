@@ -1,0 +1,1 @@
+Clustering to determine groups of people by their comments on video about AI and its correlation and effects on learning in Indonesia
